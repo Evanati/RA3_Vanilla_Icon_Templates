@@ -1,6 +1,6 @@
 # Red Alert 3 Vanilla Icon Templates
 
-A collection of reconstructed vanilla-style button and portrait templates (as PSDs) for 
+A collection of reconstructed vanilla-style button/portrait templates (as PSDs) for 
 Command & Conquer: Red Alert 3, developed as part of the Red Alert 3: Ultimate War project 
 and made available to the RA3 modding community.
 
