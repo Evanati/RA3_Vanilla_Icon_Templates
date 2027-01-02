@@ -1,2 +1,2 @@
-The outer edges of "Soviet portrait baseline" and "Soviet portrait template" is slightly inconsistent 
+The outer edges of "Soviet portrait baseline" and "Soviet portrait template" are slightly inconsistent 
 with those of the other factions. This is a vanilla RA3 inconsistency (not introduced).
