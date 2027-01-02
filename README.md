@@ -2,7 +2,7 @@
 
 A collection of reconstructed vanilla-style button/portrait templates (Photoshop PSD) for C&C: Red Alert 3, made as part of the Red Alert 3: Ultimate War project and made available to the RA3 modding community.
 
-Modders are welcome to use, modify and share these templates for non-commercial modding purposes. Recreating them to this level of quality was cancerous, so I hope someone can use them lol.
+Modders are welcome to use, modify and share these templates for non-commercial modding purposes. Recreating them to this level of quality was soul-crushing, so I hope someone can use them lol.
 
 ## Previews
 
